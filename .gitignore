@@ -1,0 +1,47 @@
+# PHX Logger - Git Ignore File
+
+# IDE and Editor files
+.vscode/
+.idea/
+.sublime-project
+.sublime-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# PHP and Composer
+vendor/
+composer.lock
+.php-cs-fixer.cache
+.phpunit.result.cache
+
+# Logs
+logs/
+storage/logs/
+*.log
+*.log.*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing
+coverage/
+.phpunit.result.cache
+
+# OS
+*.~
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Project specific
+node_modules/
+dist/
+build/
+*.zip
